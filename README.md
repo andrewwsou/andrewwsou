@@ -17,9 +17,12 @@
 
 ### 💼 Experience
 
-- 📜 **IngenioSpec**, software engineer intern, now
-- 🧬 **Roche**, software engineer intern, summer 2026
-- 🎓 **UC Irvine**, research intern and former teaching assistant
+| Company | Role | Dates |
+|---|---|---|
+| **IngenioSpec** | Software Engineer Intern | Sep 2026 – Present |
+| **Roche** | Software Engineer Intern | Jun 2026 – Sep 2026 |
+| **UC Irvine, Software Design and Collaboration Lab** | Research Intern | Jan 2026 – Jun 2026, Sep 2026 – Present |
+| **UC Irvine, ICS Department** | Teaching Assistant | Mar 2025 – Mar 2026 |
 
 ### 🚀 Things I've built
 
