@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=140&section=header&text=Andrew%20Sou&fontColor=ffffff&fontSize=42" width="100%" alt="Andrew Sou" />
+
 # Hey, I'm Andrew 👋
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+engineering+student+at+UC+Irvine;Backend%2C+search+and+AI+tools;I+also+build+VALORANT+stat+trackers" alt="Software engineering student at UC Irvine. Backend, search and AI tools." />
