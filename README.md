@@ -37,7 +37,7 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[VALORANT StatTrack](https://github.com/andrewwsou/valorant-tracker)** | Look up any player's rank, matches and stats, then compare them on a leaderboard | Next.js, PostgreSQL, Redis, Docker |
+| **[VALORANT Tracker](https://github.com/andrewwsou/valorant-tracker)** | Look up any player's rank, matches and stats, then compare them on a leaderboard | Next.js, PostgreSQL, Redis, Docker |
 | **[ProgressArc](https://github.com/andrewwsou/progress-tracker)** | Habit tracker with streaks and XP, where every reward is counted exactly once | Java, Spring Boot, React, AWS SQS |
 | **[JobBot](https://github.com/jaydent4/JobBot)** | Discord bot that posts new jobs, for the unemployed and chronically online. Built with a team | Python, PostgreSQL, Kubernetes |
 
