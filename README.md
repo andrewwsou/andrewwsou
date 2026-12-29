@@ -11,25 +11,25 @@
 
 ### Interests
 
-- AI, LLMs and agentic systems
-- Backend and full-stack development
-- Cloud and infrastructure
+- 🤖 AI, LLMs and agentic systems
+- ⚙️ Backend and full-stack development
+- ☁️ Cloud and infrastructure
 
 ### Experience
 
-- **IngenioSpec**<br />
+- 💡 **IngenioSpec**<br />
   Software Engineer Intern<br />
   <sub>Sep 2026 – Present</sub>
 
-- **Roche**<br />
+- 🧬 **Roche**<br />
   Software Engineer Intern<br />
   <sub>Jun – Sep 2026</sub>
 
-- **UC Irvine, Software Design Lab**<br />
+- 🔬 **UC Irvine, Software Design Lab**<br />
   Research Intern<br />
   <sub>Jan – Jun 2026, Sep 2026 – Present</sub>
 
-- **UC Irvine, ICS Department**<br />
+- 🎓 **UC Irvine, ICS Department**<br />
   Teaching Assistant<br />
   <sub>Mar 2025 – Mar 2026</sub>
 
