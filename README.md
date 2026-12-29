@@ -2,20 +2,20 @@
 
 # Hello, I'm Andrew 🐻‍❄️
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Engineer;Backend+systems+and+APIs;Search+and+AI+tools;Java%2C+Python%2C+TypeScript" alt="Software Engineer. Backend systems and APIs, search and AI tools. Java, Python, TypeScript." />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Engineer;Backend+systems+and+APIs;AI+agents+and+LLMs;Java%2C+Python%2C+TypeScript" alt="Software Engineer. Backend systems and APIs, AI agents and LLMs. Java, Python, TypeScript." />
 
 <a href="https://linkedin.com/in/andrewsou/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://github.com/andrewwsou?tab=repositories"><img src="https://img.shields.io/badge/Projects-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
 
 </div>
 
-### 🧠 What I'm into
+### 🧠 Interests
 
-- 🔎 Search and ranking over millions of documents
-- 🤖 AI agents, and testing whether they actually work
-- ⚙️ Backend systems that don't lose or double-count data
+- 🤖 AI, LLMs and agentic systems
+- ⚙️ Backend and full-stack development
+- ☁️ Cloud and infrastructure
 
-### 💼 Where I've worked
+### 💼 Experience
 
 - 📜 **IngenioSpec**, software engineer intern, now
 - 🧬 **Roche**, software engineer intern, summer 2026
