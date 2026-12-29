@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Andrew 🐻‍❄️
+# Hello, I'm Andrew 🐻‍❄️
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Engineer;Backend+systems+and+APIs;Search+and+AI+tools;Java%2C+Python%2C+TypeScript" alt="Software Engineer. Backend systems and APIs, search and AI tools. Java, Python, TypeScript." />
 
