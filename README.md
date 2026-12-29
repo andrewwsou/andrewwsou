@@ -17,10 +17,21 @@
 
 ### Experience
 
-- **Software Engineer Intern**, IngenioSpec (Sep 2026 – Present)
-- **Software Engineer Intern**, Roche (Jun 2026 – Sep 2026)
-- **Research Intern**, UC Irvine Software Design and Collaboration Lab (Jan 2026 – Jun 2026, Sep 2026 – Present)
-- **Teaching Assistant**, UC Irvine ICS Department (Mar 2025 – Mar 2026)
+- **IngenioSpec**<br />
+  Software Engineer Intern<br />
+  <sub>Sep 2026 – Present</sub>
+
+- **Roche**<br />
+  Software Engineer Intern<br />
+  <sub>Jun – Sep 2026</sub>
+
+- **UC Irvine, Software Design Lab**<br />
+  Research Intern<br />
+  <sub>Jan – Jun 2026, Sep 2026 – Present</sub>
+
+- **UC Irvine, ICS Department**<br />
+  Teaching Assistant<br />
+  <sub>Mar 2025 – Mar 2026</sub>
 
 ### Projects
 
