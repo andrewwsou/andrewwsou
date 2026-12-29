@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=140&section=header&text=Andrew%20Sou&fontColor=ffffff&fontSize=42" width="100%" alt="Andrew Sou" />
-
 # Hey, I'm Andrew 👋
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+engineering+student+at+UC+Irvine;Backend%2C+search+and+AI+tools;I+also+build+VALORANT+stat+trackers" alt="Software engineering student at UC Irvine. Backend, search and AI tools." />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Engineer;Backend+systems+and+APIs;Search+and+AI+tools;Java%2C+Python%2C+TypeScript" alt="Software Engineer. Backend systems and APIs, search and AI tools. Java, Python, TypeScript." />
 
 <a href="https://linkedin.com/in/andrewsou/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://github.com/andrewwsou?tab=repositories"><img src="https://img.shields.io/badge/Projects-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
